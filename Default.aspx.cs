@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace PersonalityTestApp  // Match your project name exactly
+namespace PersonalityTestApp
 {
     public partial class Default : System.Web.UI.Page
     {
@@ -10,6 +10,9 @@ namespace PersonalityTestApp  // Match your project name exactly
             if (optMountain.Checked) selected = "Mountain";
             else if (optForest.Checked) selected = "Forest";
             else if (optOcean.Checked) selected = "Ocean";
+            else if (optDesert.Checked) selected = "Desert";
+            else if (optCity.Checked) selected = "City";
+            else if (optWaterfall.Checked) selected = "Waterfall";
 
             if (!string.IsNullOrEmpty(selected))
             {

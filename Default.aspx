@@ -99,6 +99,7 @@
             <p>Select <strong>first image</strong> jo nazar aaye:</p>
             
             <div class="images-container">
+                <!-- Original Images -->
                 <div class="image-option" onclick="selectImage('<%= optMountain.ClientID %>', this)">
                     <asp:RadioButton ID="optMountain" GroupName="Image" runat="server" />
                     <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Mountain" />
@@ -115,6 +116,25 @@
                     <asp:RadioButton ID="optOcean" GroupName="Image" runat="server" />
                     <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=400" alt="Ocean" />
                     <div class="image-label">Ocean</div>
+                </div>
+
+                <!-- New Images -->
+                <div class="image-option" onclick="selectImage('<%= optDesert.ClientID %>', this)">
+                    <asp:RadioButton ID="optDesert" GroupName="Image" runat="server" />
+                    <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=400" alt="Desert" />
+                    <div class="image-label">Desert</div>
+                </div>
+                
+                <div class="image-option" onclick="selectImage('<%= optCity.ClientID %>', this)">
+                    <asp:RadioButton ID="optCity" GroupName="Image" runat="server" />
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400" alt="City" />
+                    <div class="image-label">City</div>
+                </div>
+                
+                <div class="image-option" onclick="selectImage('<%= optWaterfall.ClientID %>', this)">
+                    <asp:RadioButton ID="optWaterfall" GroupName="Image" runat="server" />
+                    <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=400" alt="Waterfall" />
+                    <div class="image-label">Waterfall</div>
                 </div>
             </div>
             
